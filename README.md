@@ -127,7 +127,7 @@ The switch logs also demonstrated MAC address learning, unicast forwarding, and 
 
 Watch the project demonstration:
 
-[▶ View Virtual Switch Demo](demo/VSwitch-Project.mp4)
+🎬 [Watch Project Demonstration](https://gunjalmanocha.github.io/layer2-virtual-switch/)
 
 The video demonstrates virtual host communication, Ethernet frame forwarding, and MAC address learning through the Layer 2 virtual switch.
 
